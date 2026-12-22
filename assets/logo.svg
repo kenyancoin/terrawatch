@@ -1,0 +1,55 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="TerraWatch Logo">
+  <defs>
+    <linearGradient id="twBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2218" />
+      <stop offset="55%" stop-color="#174a32" />
+      <stop offset="100%" stop-color="#0d2b1e" />
+    </linearGradient>
+    <linearGradient id="twGoldGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f9d55" />
+      <stop offset="30%" stop-color="#f2cf66" />
+      <stop offset="55%" stop-color="#34d37d" />
+      <stop offset="80%" stop-color="#fff2a6" />
+      <stop offset="100%" stop-color="#b88b1e" />
+    </linearGradient>
+    <linearGradient id="twSun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff6bd" />
+      <stop offset="100%" stop-color="#d9a62e" />
+    </linearGradient>
+    <linearGradient id="twRoad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe88c" />
+      <stop offset="100%" stop-color="#c99326" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded emblem background + golden-green frame -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#twBg)" stroke="url(#twGoldGreen)" stroke-width="6" />
+
+  <!-- Rising beacon / sun -->
+  <circle cx="64" cy="40" r="14" fill="url(#twSun)" />
+  <circle cx="64" cy="40" r="20" fill="none" stroke="#fff3a6" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Distant hills -->
+  <path d="M12,78 Q40,56 64,66 Q88,54 116,76 L116,104 L12,104 Z" fill="#133d29" />
+
+  <!-- Forest trees (left) -->
+  <g fill="#2fd178">
+    <polygon points="24,88 35,50 46,88" />
+    <polygon points="27,70 35,44 43,70" fill="#5ce89a" />
+  </g>
+  <polygon points="15,92 23,66 31,92" fill="#1da85d" />
+
+  <!-- Forest trees (right) -->
+  <g fill="#2fd178">
+    <polygon points="82,88 93,50 104,88" />
+    <polygon points="85,70 93,44 101,70" fill="#5ce89a" />
+  </g>
+  <polygon points="97,92 105,66 113,92" fill="#1da85d" />
+
+  <!-- Curving responsible road -->
+  <path d="M40,114 C48,96 56,82 61,68 L67,68 C72,82 80,96 88,114 Z" fill="url(#twRoad)" />
+  <path d="M64,74 L64,108" stroke="#0d261b" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" />
+
+  <!-- Base ground arc clipped neatly inside rounded square -->
+  <path d="M14,106 Q64,120 114,106 L114,116 Q64,124 14,116 Z" fill="#15663b" opacity="0.65" />
+</svg>
