@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Areas — TerraWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="i18n.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="media-tools.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><span class="logo-mark">🌿</span><span>TerraWatch</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="focus-areas.html" class="active">Focus Areas</a>
+        <a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a>
+        <a href="resources.html">Resources</a>
+        <a href="report.html">Report an Issue</a>
+        <a href="join.html" class="btn btn-dark btn-sm">Join Movement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1786519131930-44062b2b7378?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Aberdare National Park forest valley in Kenya" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Our Advocacy Pillars</span>
+        <h1>What We Advocate For</h1>
+        <p>Balancing Kenya's thriving ecosystems with durable, transparent, everyday civil infrastructure.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <article class="card pillar-detail" id="forests">
+          <div class="pillar-photo">
+            <img src="https://images.unsplash.com/photo-1786519131930-44062b2b7378?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dense green forest valley in Aberdare National Park, Kenya" loading="lazy" />
+            <span class="location-pill">📍 Aberdare National Park</span>
+          </div>
+          <div class="pillar-content">
+            <div class="pillar-icon">🌲</div>
+            <h2>Forests & Biodiversity</h2>
+            <p>Defending indigenous woodlands, wetlands, and wildlife habitats from encroachment, charcoal clearing, and unpermitted logging.</p>
+            <ul>
+              <li>Community forest boundary & anti-deforestation monitoring</li>
+              <li>Native tree nursery partnerships & restoration drives</li>
+              <li>Enforced riparian buffers along streams and springs</li>
+            </ul>
+            <div style="margin-top:1.3rem;">
+              <a href="campaigns.html" class="btn btn-dark btn-sm">Support Forest Campaigns</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card pillar-detail reverse" id="roads">
+          <div class="pillar-photo">
+            <img src="https://images.unsplash.com/photo-1691515422216-031575edf2e6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Southern Bypass aerial view inside Ngong Road Forest, Kenya" loading="lazy" />
+            <span class="location-pill">📍 Ngong Road Forest Bypass</span>
+          </div>
+          <div class="pillar-content">
+            <div class="pillar-icon">🛣️</div>
+            <h2>Responsible Roads & Mobility</h2>
+            <p>Pushing for safe, durable, drainage-smart roads that connect farms, towns, and schools without triggering landslides or severing wildlife corridors.</p>
+            <ul>
+              <li>Culvert sizing & stormwater runoff erosion control</li>
+              <li>Marked wildlife crossings & speed-calming zones</li>
+              <li>Citizen audits of road surfacing and maintenance budgets</li>
+            </ul>
+            <div style="margin-top:1.3rem;">
+              <a href="report.html" class="btn btn-primary btn-sm">Report a Road Issue</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card pillar-detail" id="infrastructure">
+          <div class="pillar-photo">
+            <img src="https://images.unsplash.com/photo-1669127300649-940337f1487e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Elevated expressway bridge and skyline in Westlands, Nairobi, Kenya" loading="lazy" />
+            <span class="location-pill">📍 Westlands, Nairobi</span>
+          </div>
+          <div class="pillar-content">
+            <div class="pillar-icon">🏗️</div>
+            <h2>Sustainable Infrastructure</h2>
+            <p>Ensuring public works—bridges, schools, clinics, utilities, and energy grids—are planned transparently and engineered to last.</p>
+            <ul>
+              <li>Open environmental impact assessments before construction</li>
+              <li>Low-impact sourcing and debris cleanup enforcement</li>
+              <li>Solar microgrids and climate-resilient public buildings</li>
+            </ul>
+            <div style="margin-top:1.3rem;">
+              <a href="campaigns.html" class="btn btn-dark btn-sm">View Infrastructure Advocacy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card pillar-detail reverse" id="water">
+          <div class="pillar-photo">
+            <img src="https://images.unsplash.com/photo-1651754164251-27e7017c8ede?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Waterfall in Mount Kenya rainforest" loading="lazy" />
+            <span class="location-pill">📍 Mount Kenya Watershed</span>
+          </div>
+          <div class="pillar-content">
+            <div class="pillar-icon">💧</div>
+            <h2>Water, Waste & Land Stewardship</h2>
+            <p>Safeguarding watersheds, shared grazing and farming zones, and public land through fair public participation.</p>
+            <ul>
+              <li>Riverbank & borehole catchment protection</li>
+              <li>Tackling illegal dumping and plastic runoff</li>
+              <li>Meaningful resident input in land-use zoning</li>
+            </ul>
+            <div style="margin-top:1.3rem;">
+              <a href="join.html" class="btn btn-outline btn-sm">Join a Local Cleanup</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="color:#fff; margin-bottom:0.75rem;"><span class="logo-mark" style="background:var(--accent);">🌿</span><span>TerraWatch</span></a>
+          <p style="max-width:40ch;">Independent civic advocacy for thriving forests, resilient roads, sustainable infrastructure, and transparent stewardship.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="focus-areas.html">Focus Areas</a></li>
+            <li><a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a></li>
+            <li><a href="resources.html">Resources</a>
+        <a href="report.html">Report an Issue</a></li>
+            <li><a href="join.html">Join & Volunteer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>hello@terrawatch.example</li>
+            <li>Public Hearings & Audits</li>
+            <li>Photos via Unsplash</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> TerraWatch Conservancy Advocacy.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="i18n.js"></script>
+  <script src="theme.js"></script>
+  <script src="media-tools.js"></script>
+  <script src="backend.js"></script>
+</body>
+</html>

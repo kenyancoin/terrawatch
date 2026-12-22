@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report an Issue — TerraWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="i18n.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="media-tools.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><span class="logo-mark">🌿</span><span>TerraWatch</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="focus-areas.html">Focus Areas</a>
+        <a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a>
+        <a href="resources.html">Resources</a>
+        <a href="report.html" class="active">Report an Issue</a>
+        <a href="join.html" class="btn btn-dark btn-sm">Join Movement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1646342019631-b863d834575f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Open highway road along Nanyuki–Meru corridor in Kenya" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Community Issue Tracker</span>
+        <h1>Report an Environmental or Infrastructure Issue</h1>
+        <p>Click the map to drop a pin, log illegal logging, eroded roads, blocked culverts, or dumping, and build public evidence.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <!-- Interactive Kenya Issue Map -->
+        <div class="card map-card">
+          <div class="map-toolbar">
+            <div>
+              <h3>Live Kenya Issue Map</h3>
+              <p class="map-hint">Click any pin to inspect details, or click anywhere on the map to auto-fill GPS coordinates below.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="resetMapBtn">Reset View</button>
+          </div>
+
+          <div class="map-legend" aria-label="Map marker legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#1f8a4c;"></span> Forests</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#c96836;"></span> Roads</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#2b6cb0;"></span> Infrastructure</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#0d9488;"></span> Water</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#c99714;"></span> Other</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#c96836; border:2px solid #ffe875;"></span> Urgent</span>
+          </div>
+
+          <div class="map-wrapper">
+            <div id="issueMap" class="issue-map" aria-label="Interactive map of reported issues in Kenya"></div>
+          </div>
+          <div class="map-selection-status" id="mapSelectionStatus"></div>
+        </div>
+
+        <div class="split-grid">
+          <form class="card" id="reportForm">
+            <h3 style="margin-bottom:1rem;">Submit an Observation</h3>
+
+            <div class="form-group">
+              <label for="repTitle">Short Title</label>
+              <input type="text" id="repTitle" placeholder="e.g., Collapsed culvert washing out river bank" required />
+            </div>
+
+            <div class="form-group">
+              <label for="repCategory">Category</label>
+              <select id="repCategory" required>
+                <option value="Forests">Forests & Illegal Logging</option>
+                <option value="Roads">Roads & Drainage</option>
+                <option value="Infrastructure">Infrastructure & Construction</option>
+                <option value="Water">Water, Pollution & Waste</option>
+                <option value="Other">Other Conservancy Issue</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="repLocation">Location / Road / GPS Pin</label>
+              <div class="location-row">
+                <input type="text" id="repLocation" placeholder="Click map above, use GPS, or type location" required />
+                <button type="button" class="btn btn-outline btn-sm" id="locateBtn" title="Use GPS">GPS</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="repSeverity">Urgency Level</label>
+              <select id="repSeverity">
+                <option value="Standard">Standard — Needs review & planning</option>
+                <option value="Urgent">Urgent — Active damage or safety hazard</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="repDesc">Details</label>
+              <textarea id="repDesc" rows="3" placeholder="Describe what you saw, approximate scale, and suggested fix..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Log Community Report & Pin</button>
+            <div class="notice" id="reportNotice">Report logged and pinned on the map! Connect a backend later to share live across all visitors.</div>
+          </form>
+
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+              <h3 style="font-size:1.3rem;">Recent Community Reports (<span id="reportCountStat">4</span>)</h3>
+              <span style="font-size:0.82rem; color:var(--muted);">Click a card to locate</span>
+            </div>
+            <div class="feed-list" id="reportsFeed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="color:#fff; margin-bottom:0.75rem;"><span class="logo-mark" style="background:var(--accent);">🌿</span><span>TerraWatch</span></a>
+          <p style="max-width:40ch;">Independent civic advocacy for thriving forests, resilient roads, sustainable infrastructure, and transparent stewardship.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="focus-areas.html">Focus Areas</a></li>
+            <li><a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a></li>
+            <li><a href="resources.html">Resources</a>
+        <a href="report.html">Report an Issue</a></li>
+            <li><a href="join.html">Join & Volunteer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>hello@terrawatch.example</li>
+            <li>Public Hearings & Audits</li>
+            <li>Map: OpenStreetMap & Leaflet</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> TerraWatch Conservancy Advocacy.</div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="i18n.js"></script>
+  <script src="theme.js"></script>
+  <script src="media-tools.js"></script>
+  <script src="backend.js"></script>
+</body>
+</html>

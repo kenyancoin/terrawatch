@@ -1,0 +1,142 @@
+﻿.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--forest);
+  border: 2px solid var(--gold);
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(229, 190, 79, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 16px rgba(255, 243, 166, 0.45), 0 0 10px rgba(52, 211, 125, 0.35);
+}
+
+/* Dark Emerald Theme */
+html.dark-emerald {
+  --cream: #081510;
+  --surface: #0f231a;
+  --ink: #eaf3ec;
+  --muted: #a6beb0;
+  --border: #204635;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 18px rgba(229, 190, 79, 0.18), 0 0 12px rgba(52, 211, 125, 0.14);
+  --shadow-glitter: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 28px rgba(255, 243, 166, 0.45), 0 0 18px rgba(52, 211, 125, 0.38);
+}
+
+html.dark-emerald body { background: #081510; color: #eaf3ec; }
+html.dark-emerald header { background: rgba(9, 24, 18, 0.94); }
+html.dark-emerald .alt-bg { background: #0b1c15; }
+html.dark-emerald h1,
+html.dark-emerald h2,
+html.dark-emerald h3,
+html.dark-emerald h4,
+html.dark-emerald .logo,
+html.dark-emerald label { color: #fff2a8; }
+
+html.dark-emerald .nav-links a { color: #dfece3; }
+html.dark-emerald .nav-links a:hover,
+html.dark-emerald .nav-links a.active { color: #fff2a8; }
+html.dark-emerald .menu-toggle { background: #0f231a; color: #fff2a8; }
+
+html.dark-emerald .card-link-label,
+html.dark-emerald .kpi-card strong,
+html.dark-emerald .pin-cta,
+html.dark-emerald .map-selection-status,
+html.dark-emerald .article-tag,
+html.dark-emerald .agency-card .agency-links a,
+html.dark-emerald #checklistProgress { color: #6ef2a6; }
+
+html.dark-emerald .article-tag,
+html.dark-emerald .pillar-icon,
+html.dark-emerald .map-source-badge,
+html.dark-emerald .legend-item {
+  background: #143124;
+  color: #fff2a8;
+  border-color: rgba(229, 190, 79, 0.6);
+}
+
+html.dark-emerald .badge { background: #163a2a; color: #a7f7c7; }
+html.dark-emerald .badge.roads { background: #3b2416; color: #ffd0b0; }
+html.dark-emerald .badge.infra { background: #172e47; color: #b7dbff; }
+html.dark-emerald .badge.water { background: #123634; color: #9ff0ea; }
+
+html.dark-emerald .project-meta-grid,
+html.dark-emerald .note-item,
+html.dark-emerald .letter-box,
+html.dark-emerald .check-item,
+html.dark-emerald .feed-controls,
+html.dark-emerald .empty-feed {
+  background: #122a20;
+  color: #eaf3ec;
+  border-color: rgba(229, 190, 79, 0.45);
+}
+
+html.dark-emerald .project-meta-grid div strong { color: #fff2a8; }
+html.dark-emerald .disclaimer-banner {
+  background: #2b2410;
+  color: #ffe8a3;
+  border-color: var(--gold);
+}
+
+html.dark-emerald .agency-card strong.hotline {
+  background: #2b2410;
+  color: #fff2a8;
+}
+
+html.dark-emerald input,
+html.dark-emerald select,
+html.dark-emerald textarea {
+  background: #0a1b14;
+  color: #f1f7f2;
+  border-color: #2c5c46;
+}
+
+html.dark-emerald input::placeholder,
+html.dark-emerald textarea::placeholder { color: #7f9d8c; }
+
+html.dark-emerald .btn-outline,
+html.dark-emerald .filter-btn {
+  background: #122a20;
+  color: #fff2a8;
+}
+html.dark-emerald .btn-outline:hover { background: #1d4a36; color: #fff; }
+html.dark-emerald .filter-btn.active { background: #1d573a; color: #fff3b0; }
+html.dark-emerald .signed-btn { background: #194531 !important; color: #9ff7c4 !important; }
+
+html.dark-emerald .progress-track { background: #1a382b; }
+html.dark-emerald .report-item { background: #11261d; }
+html.dark-emerald .report-item p[style] { color: #a7f7c7 !important; }
+html.dark-emerald .notice { background: #153828; color: #fff2a8; }
+html.dark-emerald .share-copy { background: #163628; color: #fff2a8; }
+
+html.dark-emerald .lang-toggle,
+html.dark-emerald .theme-toggle {
+  background: #11261d;
+  color: #fff2a8;
+}
+html.dark-emerald .lang-btn { color: #d5e6dc; }
+html.dark-emerald .lang-btn.active { background: #226343; color: #fff3b0; }
+
+html.dark-emerald .leaflet-popup-content-wrapper,
+html.dark-emerald .leaflet-popup-tip {
+  background: #0f231a;
+  color: #eaf3ec;
+}
+html.dark-emerald .popup-title { color: #fff2a8; }
+html.dark-emerald .popup-loc { color: #6ef2a6; }
+html.dark-emerald .popup-desc,
+html.dark-emerald .popup-date { color: #a6beb0; }
+
+@media (max-width: 860px) {
+  html.dark-emerald .nav-links { background: #0b1c15; }
+}
+
+@media print {
+  .theme-toggle { display: none !important; }
+}

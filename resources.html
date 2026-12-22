@@ -1,0 +1,232 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citizen Action & Rights Hub — TerraWatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="resources.css" />
+  <link rel="stylesheet" href="i18n.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="media-tools.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><span class="logo-mark">🌿</span><span>TerraWatch</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="focus-areas.html">Focus Areas</a>
+        <a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a>
+        <a href="resources.html" class="active">Resources</a>
+        <a href="report.html">Report</a>
+        <a href="join.html" class="btn btn-dark btn-sm">Join Movement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1651754164251-27e7017c8ede?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Mount Kenya rainforest waterfall" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Know Your Rights • Take Action</span>
+        <h1>Citizen Action & Rights Hub</h1>
+        <p>Kenyan environmental rights, ready-to-send official letter templates, field audit checklists, and verified reporting hotlines.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Your Environmental Rights in Kenya</h2>
+          <p>Plain-language summary of constitutional and legal protections for citizens and communities.</p>
+        </div>
+
+        <div class="rights-grid">
+          <article class="card">
+            <span class="article-tag">Article 42 • Constitution</span>
+            <h3>Clean & Healthy Environment</h3>
+            <p>Every person has the right to a clean and healthy environment protected for present and future generations.</p>
+          </article>
+          <article class="card">
+            <span class="article-tag">Article 69 & EMCA</span>
+            <h3>Public Participation in EIAs</h3>
+            <p>Major roads, dams, and developments require Environmental Impact Assessments and public comment before licensing—typically a 30-day window on published notices.</p>
+          </article>
+          <article class="card">
+            <span class="article-tag">Article 35 • Constitution</span>
+            <h3>Access to Information</h3>
+            <p>Every citizen has the right to request public information held by the State, including project plans, audits, and environmental licences.</p>
+          </article>
+          <article class="card">
+            <span class="article-tag">Article 70 • Enforcement</span>
+            <h3>Right to Seek Redress</h3>
+            <p>If environmental rights are denied or threatened, citizens can seek redress via NECC, the National Environment Tribunal, or the Environment and Land Court.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <h2>Official Letter & Petition Generator</h2>
+          <p>Customize a draft below, copy it to email, or download it as a text file.</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="card">
+            <div class="form-group">
+              <label for="tplType">Template Type</label>
+              <select id="tplType">
+                <option value="eia">EIA Public Comment / Objection (NEMA)</option>
+                <option value="ati">Access to Information Request (Article 35)</option>
+                <option value="logging">Illegal Logging / Forest Incident Report</option>
+                <option value="road">Road Drainage & Safety Audit Request</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="tplName">Your Name / Community Group</label><input id="tplName" placeholder="e.g., Jane Mwangi / Nyeri Green Group" /></div>
+            <div class="form-group"><label for="tplCounty">County / Ward</label><input id="tplCounty" placeholder="e.g., Kiambu / Limuru" /></div>
+            <div class="form-group"><label for="tplTarget">Project, Road, or Forest Block</label><input id="tplTarget" placeholder="e.g., Southern Bypass Culvert km 8" /></div>
+            <div class="form-group"><label for="tplDetails">Facts, Dates & Evidence</label><textarea id="tplDetails" rows="3" placeholder="What happened, exact coordinates, and what action you request..."></textarea></div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom:0.75rem;">Live Draft Preview</h3>
+            <div class="letter-box" id="letterOutput"></div>
+            <div class="letter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="copyLetterBtn">Copy Letter</button>
+              <button type="button" class="btn btn-dark btn-sm" id="downloadLetterBtn">Download .txt</button>
+            </div>
+            <div class="notice" id="letterNotice"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="split-grid">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+              <h3>Field Audit Checklist</h3>
+              <span id="checklistProgress" style="font-size:0.82rem; font-weight:700; color:var(--emerald-deep);">0 of 6 completed</span>
+            </div>
+            <p style="margin-top:0.35rem;">Use this checklist when documenting forest clearing, road damage, or construction impacts.</p>
+            <div class="checklist-list" id="auditChecklist"></div>
+            <button type="button" class="btn btn-outline btn-sm" id="resetChecklistBtn">Reset Checklist</button>
+          </div>
+
+          <div class="card">
+            <h3>Independent Escalation Channels</h3>
+            <p>If an initial report or complaint is not handled satisfactorily, Kenyan law provides independent review bodies:</p>
+            <ul>
+              <li><strong>NECC</strong> — National Environment Complaints Committee</li>
+              <li><strong>NET</strong> — National Environment Tribunal (licence appeals)</li>
+              <li><strong>ELC</strong> — Environment and Land Court</li>
+              <li><strong>CAJ</strong> — Commission on Administrative Justice (Ombudsman)</li>
+            </ul>
+            <p style="margin-top:0.9rem; font-size:0.84rem;"><em>Note: This hub is for civic information only and is not formal legal advice.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <h2>Official Kenya Reporting Directory</h2>
+          <p>Verified agency hotlines and emails for escalating forest, pollution, road, and infrastructure issues.</p>
+        </div>
+
+        <div class="agency-grid">
+          <article class="card agency-card">
+            <span class="article-tag">Environment & EIAs</span>
+            <h3>NEMA</h3>
+            <p>Illegal dumping, effluent discharge, wetland encroachment, construction soil dumping, and EIA queries.</p>
+            <strong class="hotline">📞 0741 101 100 / 0786 101 100</strong>
+            <div class="agency-links">
+              <a href="https://www.nema.go.ke" target="_blank" rel="noopener">nema.go.ke →</a>
+              <span>incidence@nema.go.ke</span>
+            </div>
+          </article>
+
+          <article class="card agency-card">
+            <span class="article-tag">Illegal Logging</span>
+            <h3>24-Hr Forest Hotline</h3>
+            <p>Report illegal tree cutting, charcoal burning, forest fires, and encroachment nationwide.</p>
+            <strong class="hotline">📞 0800 724 570 (Toll-Free)</strong>
+            <div class="agency-links">
+              <a href="https://www.kenyaforestservice.org" target="_blank" rel="noopener">kenyaforestservice.org →</a>
+              <span>KFS: 020 2014663 / info@kenyaforestservice.org</span>
+            </div>
+          </article>
+
+          <article class="card agency-card">
+            <span class="article-tag">National Highways</span>
+            <h3>KeNHA</h3>
+            <p>Major trunk highways, bridges, roadside drainage, and highway integrity complaints.</p>
+            <strong class="hotline">📞 0800 211 244 (Toll-Free)</strong>
+            <div class="agency-links">
+              <a href="https://kenha.co.ke" target="_blank" rel="noopener">kenha.co.ke →</a>
+              <span>complaints@kenha.co.ke</span>
+            </div>
+          </article>
+
+          <article class="card agency-card">
+            <span class="article-tag">Rural & Urban Roads</span>
+            <h3>KeRRA & KURA</h3>
+            <p><strong>KeRRA</strong> manages rural roads; <strong>KURA</strong> manages urban road networks & drainage.</p>
+            <strong class="hotline">📞 KeRRA: 0800 721 901 | KURA: 020 2722222</strong>
+            <div class="agency-links">
+              <a href="https://kerra.go.ke" target="_blank" rel="noopener">kerra.go.ke (dg@kerra.go.ke) →</a>
+              <a href="https://kura.go.ke" target="_blank" rel="noopener">kura.go.ke (info@kura.go.ke) →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="color:#fff; margin-bottom:0.75rem;"><span class="logo-mark" style="background:var(--accent);">🌿</span><span>TerraWatch</span></a>
+          <p style="max-width:40ch;">Independent civic advocacy for thriving forests, resilient roads, sustainable infrastructure, and transparent stewardship.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="focus-areas.html">Focus Areas</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="campaigns.html">Campaigns</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="report.html">Report an Issue</a></li>
+            <li><a href="join.html">Join & Volunteer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul><li>hello@terrawatch.example</li><li>Public Hearings & Audits</li><li>Photos via Unsplash</li></ul>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> TerraWatch Conservancy Advocacy.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="resources.js"></script>
+  <script src="i18n.js"></script>
+  <script src="theme.js"></script>
+  <script src="media-tools.js"></script>
+  <script src="backend.js"></script>
+</body>
+</html>

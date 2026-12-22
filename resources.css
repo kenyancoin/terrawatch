@@ -1,0 +1,100 @@
+﻿.rights-grid, .agency-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.35rem;
+}
+
+.article-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  background: #e5efe8;
+  color: var(--emerald-deep);
+  border: 1.5px solid var(--gold);
+  margin-bottom: 0.65rem;
+}
+
+.letter-box {
+  background: #f8faf5;
+  border: 1.5px solid rgba(229, 190, 79, 0.75);
+  border-radius: 10px;
+  padding: 1.15rem;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  color: var(--ink);
+  min-height: 290px;
+  max-height: 410px;
+  overflow-y: auto;
+}
+
+.letter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.checklist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 1rem 0 1.2rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  background: #f5f7f2;
+  padding: 0.65rem 0.85rem;
+  border-radius: 9px;
+  border: 1px solid rgba(229, 190, 79, 0.45);
+  cursor: pointer;
+  font-size: 0.92rem;
+}
+
+.check-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 0.2rem;
+  accent-color: var(--emerald-deep);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.check-item.done span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.agency-card strong.hotline {
+  display: inline-block;
+  margin-top: 0.55rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 8px;
+  background: #fff6d9;
+  border: 1px solid var(--gold);
+  color: var(--forest);
+  font-size: 0.88rem;
+}
+
+.agency-card .agency-links {
+  margin-top: 0.7rem;
+  font-size: 0.84rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.agency-card .agency-links a {
+  color: var(--emerald-deep);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+}

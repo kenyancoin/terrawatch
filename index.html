@@ -1,0 +1,243 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TerraWatch — Conservancy & Sustainable Infrastructure Advocacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="i18n.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="media-tools.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">🌿</span>
+        <span>TerraWatch</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="focus-areas.html">Focus Areas</a>
+        <a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a>
+        <a href="resources.html">Resources</a>
+        <a href="report.html">Report an Issue</a>
+        <a href="join.html" class="btn btn-dark btn-sm">Join Movement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Real Video Background Hero -->
+    <section class="hero">
+      <video
+        class="hero-video"
+        id="heroVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="https://images.unsplash.com/photo-1691515422216-031575edf2e6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+      >
+        <source src="https://assets.mixkit.co/active_storage/video_items/100192/1721169129/100192-video-720.mp4" type="video/mp4" />
+        <source src="https://assets.mixkit.co/videos/43607/43607-720.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <span class="hero-caption">Real aerial forest landscape • Poster: Ngong Road Forest, Kenya</span>
+      <button type="button" class="motion-toggle" id="motionToggle">⏸ Pause Video</button>
+
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Community Conservancy & Public Accountability</span>
+          <h1>Protecting Forests. Building Smarter Roads & Infrastructure.</h1>
+          <p>
+            Development and nature don't have to be enemies. We unite citizens, planners, and conservationists to defend forest ecosystems, champion resilient eco-friendly roads, and hold public infrastructure projects accountable.
+          </p>
+          <div class="hero-actions">
+            <a href="report.html" class="btn btn-primary">Report an Issue</a>
+            <a href="campaigns.html" class="btn btn-outline">Explore Campaigns</a>
+          </div>
+        </div>
+        <div class="stats-card" aria-label="Conservancy impact metrics">
+          <div class="stat">
+            <strong>42K+</strong>
+            <span>Trees protected & replanted</span>
+          </div>
+          <div class="stat">
+            <strong>180 km</strong>
+            <span>Road corridors audited</span>
+          </div>
+          <div class="stat">
+            <strong id="reportCountStat">3</strong>
+            <span>Community alerts logged</span>
+          </div>
+          <div class="stat">
+            <strong>14</strong>
+            <span>Active policy proposals</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Preview with Real Kenyan Photos -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>Explore Our Services</h2>
+          <p>Every advocacy tool has its own dedicated page—backed by real scenes from across Kenya.</p>
+        </div>
+
+        <div class="grid-auto">
+          <a href="focus-areas.html" class="card media-card service-link-card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1786519131930-44062b2b7378?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dense green forest valley in Aberdare National Park, Kenya" loading="lazy" />
+              <span class="location-pill">📍 Aberdare National Park</span>
+            </div>
+            <div class="media-body">
+              <div>
+                <h3>Focus Areas</h3>
+                <p>Read our policy standards for forests, responsible roads, sustainable infrastructure, and watersheds.</p>
+              </div>
+              <span class="card-link-label">View Focus Areas →</span>
+            </div>
+          </a>
+
+          <a href="campaigns.html" class="card media-card service-link-card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1691515422216-031575edf2e6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Aerial view of Southern Bypass cutting through Ngong Road Forest, Kenya" loading="lazy" />
+              <span class="location-pill">📍 Ngong Road Forest</span>
+            </div>
+            <div class="media-body">
+              <div>
+                <h3>Active Campaigns</h3>
+                <p>Filter open petitions by cause, track supporter progress, and back key local proposals.</p>
+              </div>
+              <span class="card-link-label">Browse Campaigns →</span>
+            </div>
+          </a>
+
+          <a href="report.html" class="card media-card service-link-card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1657030225489-8544be6bc112?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Kainuk-Lodwar highway lined with trees in Kenya" loading="lazy" />
+              <span class="location-pill">📍 Kainuk–Lodwar Road</span>
+            </div>
+            <div class="media-body">
+              <div>
+                <h3>Community Issue Tracker</h3>
+                <p>Log illegal logging, eroded roads, blocked culverts, or unapproved builds with GPS pinpointing.</p>
+              </div>
+              <span class="card-link-label">Report an Issue →</span>
+            </div>
+          </a>
+
+          <a href="join.html" class="card media-card service-link-card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1747854844312-cd1b46303cda?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIxfHx8ZW58MHx8fHx8" alt="Trees and mountains in Kiambu County, Kenya" loading="lazy" />
+              <span class="location-pill">📍 Kiambu Highlands</span>
+            </div>
+            <div class="media-body">
+              <div>
+                <h3>Join & Volunteer</h3>
+                <p>Sign up for forest restoration drives, road audits, public hearings, and monthly updates.</p>
+              </div>
+              <span class="card-link-label">Get Involved →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Kenya Landscape Gallery -->
+    <section class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <h2>From the Ground in Kenya</h2>
+          <p>Why smart planning matters: our forests, transit corridors, watersheds, and cities all share one landscape.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1691515422216-031575edf2e6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Southern Bypass running through Ngong Road Forest" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <strong>Ngong Road Forest & Bypass</strong>
+              <span>Where roads meet urban woodland</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1651754164251-27e7017c8ede?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Waterfall in Mount Kenya forest" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <strong>Mount Kenya Watershed</strong>
+              <span>Vital forest headwaters & rivers</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1669127300649-940337f1487e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Westlands Nairobi Expressway bridge and skyline" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <strong>Nairobi Expressway, Westlands</strong>
+              <span>Growing urban infrastructure</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1669196741160-8fc1c0ca925b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIxfHx8ZW58MHx8fHx8" alt="Kenyan hills, trees, and agricultural land" loading="lazy" />
+            <figcaption class="gallery-overlay">
+              <strong>Rural Hills & Farmland</strong>
+              <span>Land stewardship & community livelihoods</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="color:#fff; margin-bottom:0.75rem;">
+            <span class="logo-mark" style="background:var(--accent);">🌿</span>
+            <span>TerraWatch</span>
+          </a>
+          <p style="max-width: 40ch;">Independent civic advocacy for thriving forests, resilient roads, sustainable infrastructure, and transparent stewardship.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="focus-areas.html">Focus Areas</a></li>
+            <li><a href="projects.html">Projects</a>
+        <a href="campaigns.html">Campaigns</a></li>
+            <li><a href="resources.html">Resources</a>
+        <a href="report.html">Report an Issue</a></li>
+            <li><a href="join.html">Join & Volunteer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>hello@terrawatch.example</li>
+            <li>Public Hearings & Audits</li>
+            <li>Photos via Unsplash • Video via Mixkit</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> TerraWatch Conservancy Advocacy.</div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="i18n.js"></script>
+  <script src="theme.js"></script>
+  <script src="media-tools.js"></script>
+  <script src="backend.js"></script>
+</body>
+</html>
