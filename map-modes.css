@@ -1,0 +1,59 @@
+﻿.map-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+  align-items: center;
+}
+
+.map-mode-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-right: 0.25rem;
+}
+
+.map-mode-btn {
+  padding: 0.38rem 0.88rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold);
+  background: var(--surface);
+  color: var(--forest);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s ease, background 0.16s ease, box-shadow 0.2s ease;
+}
+
+.map-mode-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 12px rgba(229, 190, 79, 0.42);
+}
+
+.map-mode-btn.active {
+  background: linear-gradient(135deg, #102a1d, #1f593b);
+  color: #fff3b0;
+  box-shadow: 0 0 14px rgba(229, 190, 79, 0.42), 0 0 8px rgba(52, 211, 125, 0.3);
+}
+
+html.dark-emerald .map-mode-btn {
+  background: #122a20;
+  color: #e9f3eb;
+}
+
+html.dark-emerald .map-mode-btn.active {
+  background: linear-gradient(135deg, #195236, #28754e);
+  color: #fff3b0;
+}
+
+/* Keyless Dark Map Mode — inverts ONLY map tiles so pins & popups stay true-color */
+.map-dark-filter .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(94%) saturate(85%);
+}
+
+@media print {
+  .map-mode-bar { display: none !important; }
+}
